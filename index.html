@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pittsburgh → Los Angeles | Road Trip 2026</title>
+<title>Pittsburgh → Grand Canyon | Road Trip 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
@@ -907,7 +907,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
 
 <div class="app-header">
   <div class="header-top">
-    <div class="header-title">Pittsburgh<span class="arr">→</span>Los Angeles</div>
+    <div class="header-title">Pittsburgh<span class="arr">→</span>Grand Canyon</div>
     <div class="header-sub"><span id="hdr-sub">Loading…</span></div>
   </div>
   <div class="tab-bar">
@@ -947,7 +947,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
         <div class="trip-progress-rail">
           <div class="trip-progress-endpoints">
             <span class="trip-progress-ep trip-progress-ep-top">Pittsburgh</span>
-            <span class="trip-progress-ep trip-progress-ep-bot">Los Angeles</span>
+            <span class="trip-progress-ep trip-progress-ep-bot">Home</span>
           </div>
           <div class="trip-progress-track"><div class="trip-progress-fill" id="trip-progress-fill"></div></div>
           <div class="trip-progress-markers" id="trip-progress-markers"></div>
@@ -1360,6 +1360,29 @@ const PIN_STATIC_PHOTOS = {
     { url:'photos/locations/canyonlands/grand-view-point/IMG_0290.JPG', caption:'' },
     { url:'photos/locations/canyonlands/grand-view-point/IMG_0292.JPG', caption:'' },
   ],
+  grandcanyon: [
+    { url:'photos/locations/grand-canyon/IMG_0294.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/IMG_0295.JPG', caption:'' },
+  ],
+  'hike-skeleton-point': [
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0297.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0298.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0299.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0300.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0302.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0303.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0306.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0309.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0310.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0311.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0312.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0313.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0314.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0315.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0317.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0319.JPG', caption:'' },
+    { url:'photos/locations/grand-canyon/skeleton-point/IMG_0320.JPG', caption:'' },
+  ],
   // Hub substops — drop files into the folders, then list URLs here
   'sub-world-cup': [
   ],
@@ -1375,9 +1398,6 @@ const SLEEP_PINS = [
   {id:'sleep-saddle', name:'Saddle & Surrey Motel', lat:40.3616, lng:-105.5085, type:'sleep', date:'2026-07-20', note:'1341 S St Vrain Ave, Estes Park'},
   {id:'sleep-river-canyon', name:'River Canyon Lodge', lat:38.5748, lng:-109.5505, type:'sleep', date:'2026-07-21', note:'Moab base camp · 3 nights'},
   {id:'sleep-mather', name:'Mather Campground', lat:36.0492, lng:-112.1215, type:'sleep', date:'2026-07-24', note:'Grand Canyon South Rim'},
-  {id:'sleep-watchman', name:'Watchman Campground', lat:37.1985, lng:-112.9870, type:'sleep', date:'2026-07-26', note:'Zion NP'},
-  {id:'sleep-vegas', name:'Las Vegas overnight', lat:36.1699, lng:-115.1398, type:'sleep', date:'2026-07-28', note:'One night in the city'},
-  {id:'sleep-jumbo', name:'Jumbo Rocks Campground', lat:33.9917, lng:-116.0065, type:'sleep', date:'2026-07-29', note:'Joshua Tree NP'},
 ];
 
 const BASE = [
@@ -1403,11 +1423,11 @@ const BASE = [
       {id:'hike-neck-spring', name:'Neck Spring Trail', kind:'hike', distanceMi:6, elevGainFt:738, note:'Jul 23 morning · 2h 26m'},
       {id:'hike-grand-view-point', name:'Grand View Point Trail', kind:'hike', distanceMi:2, elevGainFt:210, note:'Jul 23 · 43m'},
     ]},
-  {id:'grandcanyon', name:'Grand Canyon, AZ',              lat:36.0544,  lng:-112.1401, type:'park',        date:'2026-07-24', miles:265, note:'South Rim — Mather Campground'},
-  {id:'zion',        name:'Zion National Park, UT',        lat:37.2982,  lng:-113.0263, type:'park',        date:'2026-07-26', miles:165, note:'Watchman Campground, Angels Landing + Narrows'},
-  {id:'lasvegas',    name:'Las Vegas, NV',                 lat:36.1699,  lng:-115.1398, type:'city',        date:'2026-07-28', miles:160, note:'Pit stop: AC, food, Valley of Fire'},
-  {id:'joshuatree',  name:'Joshua Tree NP, CA',            lat:33.8734,  lng:-115.9010, type:'park',        date:'2026-07-29', miles:205, note:'Skull Rock + legendary dark-sky stargazing'},
-  {id:'losangeles',  name:'Los Angeles, CA',               lat:34.0522,  lng:-118.2437, type:'destination', date:'2026-07-31', miles:130, note:'New home!'},
+  {id:'grandcanyon', name:'Grand Canyon, AZ',              lat:36.0544,  lng:-112.1401, type:'park',        date:'2026-07-24', miles:265, note:'South Kaibab to Skeleton Point',
+    substops:[
+      {id:'hike-skeleton-point', name:'South Kaibab Trail → Skeleton Point', kind:'hike', distanceMi:7.5, elevGainFt:2103, note:'Jul 25 morning · 2h 50m'},
+    ]},
+  {id:'losangeles',  name:'Los Angeles, CA',               lat:34.0522,  lng:-118.2437, type:'destination', date:'2026-07-26', miles:490, note:'Home — drove straight from the South Rim'},
 ];
 
 const SCHED = [
@@ -1422,13 +1442,8 @@ const SCHED = [
   {date:'2026-07-22',type:'park',     title:'Arches National Park',           detail:'Delicate Arch, Double O Arch, Mill Creek',           miles:15,  sid:'arches'},
   {date:'2026-07-23',type:'park',     title:'Canyonlands + Dead Horse Point', detail:'Neck Spring, Grand View Point',                     miles:25,  sid:'canyonlands'},
   {date:'2026-07-24',type:'drive',    title:'Moab → Grand Canyon',            detail:'Drive south through Navajo Nation to the South Rim', miles:265, sid:'moab'},
-  {date:'2026-07-25',type:'park',     title:'Grand Canyon Day 2',             detail:'Rim Trail, Desert View Watchtower, Yavapai sunset',  miles:0,   sid:'grandcanyon'},
-  {date:'2026-07-26',type:'drive',    title:'Grand Canyon → Zion',            detail:'Drive north through Utah canyon country',            miles:165, sid:'grandcanyon'},
-  {date:'2026-07-27',type:'park',     title:'Zion Day 2',                     detail:'Angels Landing + The Narrows slot canyon swim',      miles:0,   sid:'zion'},
-  {date:'2026-07-28',type:'drive',    title:'Zion → Las Vegas',               detail:'Short desert drive into Nevada',                    miles:160, sid:'zion'},
-  {date:'2026-07-29',type:'drive',    title:'Las Vegas → Joshua Tree',        detail:'Into the Mojave Desert, camp at Jumbo Rocks',        miles:205, sid:'lasvegas'},
-  {date:'2026-07-30',type:'park',     title:'Joshua Tree Day 2',              detail:'Jumbo Rocks base camp, Arch Rock + stargazing',       miles:0,   sid:'joshuatree'},
-  {date:'2026-07-31',type:'drive',    title:'Joshua Tree → Los Angeles',      detail:'Final leg — welcome home!',                         miles:130, sid:'joshuatree'},
+  {date:'2026-07-25',type:'park',     title:'Grand Canyon Day 2',             detail:'South Kaibab → Skeleton Point',                    miles:0,   sid:'grandcanyon'},
+  {date:'2026-07-26',type:'drive',    title:'Grand Canyon → Los Angeles',     detail:'Straight shot west — skipped Zion & Joshua Tree', miles:490, sid:'grandcanyon'},
 ];
 
 // Per-day timeline: driving blocks, free time ideas, and where you sleep
@@ -1565,78 +1580,20 @@ const DAILY_PLANS = {
     title:'Grand Canyon — full rim day',
     sleep:{place:'Mather Campground, Grand Canyon',note:'Same campsite — night 2 of 2; checkout July 26 by 11:00 AM',continues:true},
     blocks:[
-      {type:'explore',start:'6:00 AM',end:'11:00 AM',label:'Morning rim hikes',ideas:['Bright Angel to 1.5 Mile Resthouse only — 3 mi, morning only','Rim Trail east toward Yaki Point','Desert View Drive — 25 mi, Navajo Watchtower']},
+      {type:'explore',start:'6:00 AM',end:'9:00 AM',label:'South Kaibab → Skeleton Point',detail:'7.5 mi · 2103 ft · 2h 50m'},
       {type:'meal',start:'11:30 AM',end:'12:30 PM',label:'Lunch'},
-      {type:'rest',start:'12:30 PM',end:'3:00 PM',label:'Midday rest',detail:'Rim is 7,000 ft — avoid inner canyon (110°F+)'},
-      {type:'explore',start:'4:00 PM',end:'7:30 PM',label:'Afternoon & sunset',ideas:['Hopi Point or Powell Point for sunset','Visitor center exhibits','Pack for Zion tomorrow']}
+      {type:'rest',start:'12:30 PM',end:'3:00 PM',label:'Midday rest',detail:'Rim is 7,000 ft — avoid deeper canyon in afternoon heat'},
+      {type:'explore',start:'4:00 PM',end:'7:30 PM',label:'Afternoon & sunset',ideas:['Hopi Point or Powell Point for sunset','Visitor center exhibits','Pack the car for the drive to LA tomorrow']}
     ]
   },
   '2026-07-26':{
-    title:'Grand Canyon → Zion',
-    sleep:{place:'Watchman Campground, Zion NP',note:'Check-in 12:00 PM noon · checkout by 11:00 AM'},
+    title:'Grand Canyon → Los Angeles — home!',
+    sleep:{place:'Los Angeles, CA',note:'Home — straight from the South Rim'},
     blocks:[
       {type:'rest',start:'6:00 AM',end:'7:30 AM',label:'Break camp at Mather Campground',ideas:['Pack up completely before leaving Grand Canyon','Mather checkout is by 11:00 AM — this early departure works']},
-      {type:'drive',start:'8:00 AM',end:'10:30 AM',label:'Drive to Zion',detail:'~165 mi · Utah canyon country'},
-      {type:'explore',start:'11:00 AM',end:'12:00 PM',label:'First canyon views',ideas:['Canyon Overlook Trail — 1 mi','Shuttle into the canyon if running']},
-      {type:'explore',start:'12:00 PM',end:'12:30 PM',label:'Check in at Watchman Campground',detail:'Check-in starts at noon; bring reservation holder photo ID'},
-      {type:'meal',start:'12:30 PM',end:'1:30 PM',label:'Lunch near park entrance'},
-      {type:'explore',start:'2:30 PM',end:'6:30 PM',label:'Afternoon hike',ideas:['Emerald Pools — shaded 1.3–3 mi','River walk in the canyon bottom','Scout Angels Landing permit for tomorrow']},
-      {type:'rest',start:'7:00 PM',end:'9:00 PM',label:'Evening at camp'}
-    ]
-  },
-  '2026-07-27':{
-    title:'Zion — big hike day',
-    sleep:{place:'Watchman Campground, Zion NP',note:'Same campsite — night 2 of 2; checkout July 28 by 11:00 AM',continues:true},
-    blocks:[
-      {type:'explore',start:'6:00 AM',end:'11:30 AM',label:'Morning adventure',ideas:['Angels Landing — 5.4 mi, permit required, chain section','Or Emerald Pools if no permit']},
-      {type:'meal',start:'12:00 PM',end:'1:00 PM',label:'Lunch'},
-      {type:'explore',start:'1:30 PM',end:'5:30 PM',label:'The Narrows',ideas:['Bottom-up Narrows — wade the Virgin River through the slot canyon','Rent shoes and dry bag in Springdale','Virgin River cooldown anywhere in the canyon']},
-      {type:'rest',start:'6:00 PM',end:'9:00 PM',label:'Evening at camp',ideas:['Pack for Vegas tomorrow']}
-    ]
-  },
-  '2026-07-28':{
-    title:'Zion → Las Vegas',
-    sleep:{place:'Las Vegas, NV',note:'Strip or off-Strip hotel — one night of AC and comfort'},
-    blocks:[
-      {type:'rest',start:'6:00 AM',end:'7:30 AM',label:'Break camp at Watchman Campground',detail:'Watchman checkout is by 11:00 AM — this early departure works'},
-      {type:'drive',start:'8:00 AM',end:'10:30 AM',label:'Drive to Las Vegas',detail:'~160 mi'},
-      {type:'explore',start:'9:00 AM',end:'10:30 AM',label:'Optional morning detour',ideas:['Valley of Fire State Park — 50 min off route, red rock at dawn']},
-      {type:'explore',start:'11:00 AM',end:'3:00 PM',label:'Vegas pit stop',ideas:['Lake Mead swim at Boulder Beach if levels allow','Restock water, sunscreen, snacks']},
-      {type:'rest',start:'3:00 PM',end:'6:00 PM',label:'Hotel downtime',ideas:['Pool, nap, shower — you’ve earned it']},
-      {type:'explore',start:'7:00 PM',end:'10:00 PM',label:'One night of city',ideas:['Great meal anywhere on the Strip','A show or walk through the lights if you want — one night is enough']}
-    ]
-  },
-  '2026-07-29':{
-    title:'Las Vegas → Joshua Tree',
-    sleep:{place:'Jumbo Rocks Campground, Joshua Tree NP',note:'Check-in 12:00 PM noon · checkout by 12:00 PM noon on July 31'},
-    blocks:[
-      {type:'drive',start:'8:00 AM',end:'11:30 AM',label:'Drive to Joshua Tree',detail:'~205 mi · Mojave Desert'},
-      {type:'rest',start:'11:30 AM',end:'3:00 PM',label:'Midday heat shelter',detail:'110°F+ — stay inside until late afternoon'},
-      {type:'rest',start:'3:00 PM',end:'4:00 PM',label:'Set up camp at Jumbo Rocks Campground',detail:'Check-in starts at noon — afternoon arrival works'},
-      {type:'explore',start:'4:30 PM',end:'7:30 PM',label:'Dusk exploration',ideas:['Skull Rock Nature Trail — 1.7 mi boulders','Arch Rock in late-afternoon light','Cholla Cactus Garden at magic hour']},
-      {type:'explore',start:'8:30 PM',end:'11:00 PM',label:'Stargazing',ideas:['Milky Way — one of SoCal’s best dark-sky parks','Bring 5+ liters water per person — no water in park']}
-    ]
-  },
-  '2026-07-30':{
-    title:'Joshua Tree — day 2',
-    sleep:{place:'Jumbo Rocks Campground, Joshua Tree NP',note:'Same campsite — night 2 of 2; checkout July 31 by noon',continues:true},
-    blocks:[
-      {type:'explore',start:'5:00 AM',end:'8:30 AM',label:'Sunrise hike',ideas:['Ryan Mountain — 3 mi, start before 5:30am for pink light','Hidden Valley — easy 1 mi loop']},
-      {type:'rest',start:'9:00 AM',end:'3:00 PM',label:'Beat the heat at camp',ideas:['Breakfast, shade, nap','Keep water topped off for the final morning']},
-      {type:'explore',start:'3:30 PM',end:'6:00 PM',label:'Last desert sights',ideas:['Any trails you missed','Joshua trees at golden hour']},
-      {type:'rest',start:'7:00 PM',end:'9:00 PM',label:'Prep for LA tomorrow',ideas:['Final grocery stop, gas up']}
-    ]
-  },
-  '2026-07-31':{
-    title:'Joshua Tree → Los Angeles — home!',
-    sleep:{place:'Los Angeles, CA',note:'Your new home — you made it!'},
-    blocks:[
-      {type:'explore',start:'5:30 AM',end:'8:00 AM',label:'Optional last sunrise',ideas:['One more short trail if you’re up early']},
-      {type:'rest',start:'8:00 AM',end:'8:30 AM',label:'Break camp at Jumbo Rocks Campground',detail:'Jumbo Rocks checkout is by noon — this early departure works'},
-      {type:'drive',start:'8:30 AM',end:'11:00 AM',label:'Drive to Los Angeles',detail:'~130 mi · final leg'},
-      {type:'explore',start:'11:00 AM',end:'1:00 PM',label:'Optional scenic detour',ideas:['Palms to Pines Scenic Byway through San Bernardino Mountains']},
-      {type:'explore',start:'1:30 PM',end:'4:00 PM',label:'Pacific celebration',ideas:['Malibu or Santa Monica — dip in the ocean after 3 weeks of desert','You did Pittsburgh → LA the long way']},
-      {type:'rest',start:'5:00 PM',end:'9:00 PM',label:'Arrive & settle in',ideas:['Unpack the car, first night in your new city']}
+      {type:'drive',start:'8:00 AM',end:'5:00 PM',label:'Drive to Los Angeles',detail:'~490 mi · I-40 W through Kingman / Barstow — skipped Zion & Joshua Tree'},
+      {type:'meal',start:'12:00 PM',end:'1:00 PM',label:'Lunch on the road',ideas:['Kingman or Needles fuel + food stop']},
+      {type:'rest',start:'5:00 PM',end:'9:00 PM',label:'Arrive & settle in',ideas:['Unpack the car, first night home in LA']}
     ]
   },
 };
@@ -1649,10 +1606,7 @@ const STAY_CLUSTERS = [
   { id:'rockies',   label:'Denver & Rockies', color:'#1D4ED8', from:'2026-07-17', to:'2026-07-20' },
   { id:'moab',    label:'Moab',             color:'#BE123C', from:'2026-07-21', to:'2026-07-23' },
   { id:'gc',      label:'Grand Canyon',     color:'#EA580C', from:'2026-07-24', to:'2026-07-25' },
-  { id:'zion',    label:'Zion',             color:'#0E7490', from:'2026-07-26', to:'2026-07-27' },
-  { id:'vegas',   label:'Las Vegas',        color:'#C026D3', from:'2026-07-28', to:'2026-07-28' },
-  { id:'jtree',   label:'Jumbo Rocks',      color:'#A16207', from:'2026-07-29', to:'2026-07-30' },
-  { id:'la',      label:'Los Angeles',      color:'#047857', from:'2026-07-31', to:'2026-07-31' },
+  { id:'la',      label:'Los Angeles',      color:'#047857', from:'2026-07-26', to:'2026-07-26' },
 ];
 
 // Photo-feed sections: multi-day stays (esp. parks) share one header
@@ -1665,18 +1619,14 @@ const PIN_FEED_SECTIONS = [
   { id:'rmnp',  from:'2026-07-19', to:'2026-07-20', place:'Rocky Mountain NP' },
   { id:'moab',  from:'2026-07-21', to:'2026-07-23', place:'Moab' },
   { id:'gc',    from:'2026-07-24', to:'2026-07-25', place:'Grand Canyon' },
-  { id:'zion',  from:'2026-07-26', to:'2026-07-27', place:'Zion' },
-  { id:'vegas', from:'2026-07-28', to:'2026-07-28' },
-  { id:'jtree', from:'2026-07-29', to:'2026-07-30', place:'Joshua Tree' },
-  { id:'la',    from:'2026-07-31', to:'2026-07-31' },
+  { id:'la',    from:'2026-07-26', to:'2026-07-26' },
 ];
 
 const WEEKS = [
   {label:'Phase 1 — Cross-Country Push',   start:'2026-07-14', end:'2026-07-17'},
   {label:'Phase 2 — The Rockies',          start:'2026-07-17', end:'2026-07-20'},
   {label:'Phase 3 — Utah Parks Cluster', start:'2026-07-21', end:'2026-07-23'},
-  {label:'Phase 4 — Arizona & Zion',     start:'2026-07-24', end:'2026-07-27'},
-  {label:'Phase 5 — Desert Finale',      start:'2026-07-28', end:'2026-07-31'},
+  {label:'Phase 4 — Grand Canyon → LA',  start:'2026-07-24', end:'2026-07-26'},
 ];
 
 const ITINERARY = [
@@ -1780,65 +1730,25 @@ const ITINERARY = [
       tip:'Island in the Sky is ~40 min from Moab. Start Neck Spring before the heat builds.'
     },
   ]},
-  {id:'arizona', label:'Phase 4 — Arizona & Zion', color:'#EA580C', segments:[
+  {id:'arizona', label:'Phase 4 — Grand Canyon → LA', color:'#EA580C', segments:[
     {label:'Days 13–14', from:'Moab, UT', to:'Grand Canyon South Rim, AZ', drive:'4 hrs · 265 mi', date:'2026-07-24',
       activities:[
-        {icon:'🥾', text:'Rim Trail — flat, paved, 13 mi total (walk any section you want)'},
-        {icon:'🥾', text:'Bright Angel to 1.5 Mile Resthouse — 3 mi, morning only in July'},
-        {icon:'👁️', text:'Mather Point — most accessible and iconic Grand Canyon overlook'},
-        {icon:'👁️', text:'Desert View Watchtower — east rim, 25 mi drive, stunning Navajo architecture'},
-        {icon:'🌅', text:'Yavapai Point at sunset — arguably the best view on the South Rim'},
+        {icon:'👁️', text:'Arrive South Rim — Mather Campground check-in'},
+        {icon:'🥾', text:'South Kaibab Trail → Skeleton Point — 7.5 mi, 2103 ft, morning (Jul 25)'},
+        {icon:'🌅', text:'Rim sunset — Hopi or Powell Point'},
       ],
       stay:'Mather Campground, Grand Canyon (2 nights; check-in noon, checkout 11:00 AM)',
-      heat:'⚠️ Rim elevation is 7,000 ft — manageable. Do NOT descend past the 1.5 Mile Resthouse in July. Inner canyon hits 110°F+.',
-      tip:'Mather Campground is on the South Rim near Mather Point. Break camp before driving to Zion on July 26.'
+      heat:'⚠️ Rim elevation is 7,000 ft. Skeleton Point is a big out-and-back — start early, carry lots of water.',
+      tip:'Mather Campground is on the South Rim near Mather Point. Break camp July 26 for the drive to LA.'
     },
-    {label:'Days 15–16', from:'Grand Canyon, AZ', to:'Zion National Park, UT', drive:'2.5 hrs · 165 mi', date:'2026-07-26',
+    {label:'Day 15', from:'Grand Canyon, AZ', to:'Los Angeles, CA', drive:'~8 hrs · 490 mi', date:'2026-07-26',
       activities:[
-        {icon:'⛺', text:'Break camp at Mather, check in at Watchman Campground'},
-        {icon:'🥾', text:'Angels Landing — 5.4 mi, permit required'},
-        {icon:'🏊', text:'The Narrows (bottom-up) — wade the Virgin River through the slot canyon'},
-        {icon:'🥾', text:'Emerald Pools Trail — 1.3–3 mi, shaded canyon walk'},
-        {icon:'👁️', text:'Canyon Overlook Trail — 1 mi, canyon view near the tunnel'},
+        {icon:'⛺', text:'Break camp at Mather — checkout by 11:00 AM'},
+        {icon:'🛣️', text:'I-40 west — Kingman, Needles, Barstow'},
+        {icon:'🌟', text:'Skip Zion & Joshua Tree — straight shot home to LA'},
       ],
-      stay:'Watchman Campground, Zion NP (2 nights; check-in noon, checkout 11:00 AM)',
-      heat:'⚠️ Zion canyon floor hits 105°F in July. The Narrows is the exception — do it when hottest. Everywhere else: hike before 9am.',
-      tip:'Angels Landing permits are lottery-based ($6). Book on recreation.gov 1–3 days ahead for best odds.'
-    },
-  ]},
-  {id:'desert', label:'Phase 5 — Desert Finale', color:'#BA7517', segments:[
-    {label:'Day 17', from:'Zion NP, UT', to:'Las Vegas, NV', drive:'2.5 hrs · 160 mi', date:'2026-07-28',
-      activities:[
-        {icon:'⛺', text:'Break camp at Watchman Campground'},
-        {icon:'👁️', text:'Valley of Fire State Park — 50 min detour, red rock at dawn'},
-        {icon:'🏊', text:'Lake Mead — swim at Boulder Beach if water levels allow'},
-        {icon:'😴', text:'Las Vegas: AC, a great meal, one night of city spectacle'},
-        {icon:'🛒', text:'Restock water, sunscreen, and road snacks for the final stretch'},
-      ],
-      stay:'Las Vegas, NV', heat:'⚠️ Las Vegas averages 107°F in July. Valley of Fire is best at dawn — plan accordingly.',
-      tip:'One night is enough. The desert parks are the point of this journey.'
-    },
-    {label:'Day 18', from:'Las Vegas, NV', to:'Joshua Tree NP, CA', drive:'3.5 hrs · 205 mi', date:'2026-07-29',
-      activities:[
-        {icon:'⛺', text:'Check in and set up camp at Jumbo Rocks Campground'},
-        {icon:'🥾', text:'Skull Rock Nature Trail — 1.7 mi, surreal boulder landscape at dusk'},
-        {icon:'🥾', text:'Arch Rock — short trail, stunning in late-afternoon light'},
-        {icon:'🌵', text:'Cholla Cactus Garden — eerie 10-min loop, magic hour photography'},
-        {icon:'🌟', text:'Milky Way stargazing — one of the best dark sky preserves in Southern California'},
-      ],
-      stay:'Jumbo Rocks Campground, Joshua Tree NP (2 nights; check-in/out noon)',
-      heat:'⚠️ Joshua Tree hits 110°F+ in July. Arrive late afternoon. Hike only at dusk and dawn. The stars are the main event.',
-      tip:'Bring 5+ liters of water per person — there is no water inside the park boundaries.'
-    },
-    {label:'Days 19–20', from:'Joshua Tree NP, CA', to:'Los Angeles, CA', drive:'2.5 hrs · 130 mi', date:'2026-07-30',
-      activities:[
-        {icon:'🌅', text:'Ryan Mountain sunrise — 3 mi, start before 5:30am for the pink light show'},
-        {icon:'🚗', text:'Palms to Pines Scenic Byway through San Bernardino Mountains (optional)'},
-        {icon:'🌊', text:'Stop at Malibu or Santa Monica — dip in the Pacific after 3 weeks in the desert'},
-        {icon:'🌟', text:'Pittsburgh to Los Angeles, the long way around — you made it'},
-      ],
-      stay:'Jumbo Rocks Campground night 2 (checkout July 31 by noon), then Los Angeles', heat:null,
-      tip:'The Pacific will feel impossibly cold and perfect after the Mojave. You earned it.'
+      stay:'Los Angeles, CA', heat:null,
+      tip:'Long desert drive — start early, keep water cold, stretch in Kingman or Needles.'
     },
   ]},
 ];
@@ -1937,9 +1847,6 @@ const PIN_JOURNAL_ALIAS = {
   'sleep-moraine': 'rmnp',
   'sleep-river-canyon': 'moab',
   'sleep-mather': 'grandcanyon',
-  'sleep-watchman': 'zion',
-  'sleep-vegas': 'lasvegas',
-  'sleep-jumbo': 'joshuatree',
 };
 
 function journalIdForPin(pin) {
@@ -2145,14 +2052,11 @@ const MAP_STOP_LABELS = {
   pittsburgh:'Pittsburgh', indianapolis:'Indianapolis', columbia:'Columbia',
   hays:'Hays', denver:'Denver', rmnp:'Rocky Mtn NP',
   moab:'Moab', arches:'Arches NP', canyonlands:'Canyonlands',
-  grandcanyon:'Grand Canyon', zion:'Zion NP', lasvegas:'Las Vegas',
-  joshuatree:'Joshua Tree', losangeles:'Los Angeles',
+  grandcanyon:'Grand Canyon', losangeles:'Los Angeles',
   'sleep-indy':'Indy sleep', 'sleep-columbia':'Columbia sleep',
   'sleep-hays':'Hays sleep', 'sleep-denver':'Denver sleep',
   'sleep-moraine':'Moraine Park', 'sleep-saddle':'Saddle & Surrey',
   'sleep-river-canyon':'River Canyon', 'sleep-mather':'Mather',
-  'sleep-watchman':'Watchman', 'sleep-vegas':'Vegas sleep',
-  'sleep-jumbo':'Jumbo Rocks',
   'eat-joes-kc':"Joe's KC", 'eat-white-castle':'White Castle',
   'eat-culvers':"Culver's", 'eat-freddys':"Freddy's",
   'eat-bonfire':'Bonfire',
@@ -2811,7 +2715,7 @@ function totalTripMiles() {
 // Major stops only — avoids cramped mileage labels (Moab covers Arches/Canyonlands cluster)
 const TRIP_PROGRESS_STOPS = [
   'pittsburgh', 'indianapolis', 'columbia', 'hays', 'denver', 'moab',
-  'grandcanyon', 'zion', 'lasvegas', 'joshuatree', 'losangeles'
+  'grandcanyon', 'losangeles'
 ];
 
 const TRIP_PROGRESS_HEADER = 108;
@@ -3208,12 +3112,7 @@ const CAL_HEADLINES = {
   '2026-07-23':'Canyonlands sunrise',
   '2026-07-24':'Drive to Grand Canyon',
   '2026-07-25':'Grand Canyon rim day',
-  '2026-07-26':'Drive to Zion',
-  '2026-07-27':'Angels Landing & Narrows',
-  '2026-07-28':'Drive to Las Vegas',
-  '2026-07-29':'Drive to Joshua Tree',
-  '2026-07-30':'Joshua Tree exploring',
-  '2026-07-31':'Drive home to LA 🎉',
+  '2026-07-26':'Drive home to LA 🎉',
 };
 
 function escapeHtml(s) {
@@ -3228,8 +3127,6 @@ function knownStayDestination(place) {
   if (p.includes('saddle & surrey')) return '1341 South Saint Vrain Avenue, Estes Park, CO 80517';
   if (p.includes('river canyon lodge')) return '1 West 200 North, Moab, UT 84532';
   if (p.includes('mather campground')) return 'Mather Campground, Grand Canyon Village, AZ';
-  if (p.includes('watchman campground')) return 'Watchman Campground, Zion National Park, UT';
-  if (p.includes('jumbo rocks')) return 'Jumbo Rocks Campground, Joshua Tree National Park, CA';
   return '';
 }
 
@@ -3766,7 +3663,7 @@ function exportGMaps() {
 function updateHeader() {
   const totalMiles = BASE.reduce((s,x)=>s+x.miles,0);
   document.getElementById('hdr-sub').textContent =
-    `~${totalMiles.toLocaleString()} miles · ${allStops().length} stops · July–August 2026`;
+    `~${totalMiles.toLocaleString()} miles · ${allStops().length} stops · July 2026`;
 }
 
 // ═══════════════════════════════════════════════
